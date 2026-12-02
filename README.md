@@ -14,7 +14,7 @@
 
 | Login | Dashboard | Transaksi |
 |:-----:|:---------:|:---------:|
-| ![Login](screenshots/login.png) | ![Dashboard](screenshots/dashboard.png) | ![Transaksi](screenshots/transaksi.png) |
+| ![Login](screenshots/login.jpeg) | ![Dashboard](screenshots/dashboard.png) | ![Transaksi](screenshots/transaksi.png) |
 
 > Simpan screenshot di folder `screenshots/` pada repositori ini.
 
