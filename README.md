@@ -14,9 +14,7 @@
 
 | Login | Dashboard | Transaksi |
 |:-----:|:---------:|:---------:|
-| ![Login](screenshots/login.jpeg) | ![Dashboard](screenshots/dashboard.png) | ![Transaksi](screenshots/transaksi.png) |
-
-> Simpan screenshot di folder `screenshots/` pada repositori ini.
+| ![Login](screenshots/login.jpeg) | ![Dashboard](screenshots/dashboard.jpeg) | ![Input Produksi](screenshots/input.jpeg) |
 
 ## 🛠️ Teknologi yang Digunakan
 
